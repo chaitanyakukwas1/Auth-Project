@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+{% extends 'testapp/base.html' %}
+{% block body_block %}
+<div class="jumbtron">
+    <div class="container">
+        <h1>Thanks for using MAHESHEXAMS</h1>
+        <p>Anyway we are feeling very sad b'z you logout, atleast 24 hrs per day you have to use
+            our app</p>
+        <h2>Please login agian to enjoy......</h2>
+        <a href="{% url 'login' %}" class="btn btn-success">Login</a>
+    </div>
+</div>
+{% endblock %}
